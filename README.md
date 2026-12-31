@@ -10,7 +10,7 @@
 | 系统 | 下载 |
 | --- | --- |
 | Windows 10 / 11 x64 | [MSI 安装包](https://github.com/webywz/Pickmo/releases/download/windows-v3.4.3/Pickmo-3.4.3-Windows-x64.msi) · [便携 ZIP](https://github.com/webywz/Pickmo/releases/download/windows-v3.4.3/Pickmo-3.4.3-Windows-x64.zip) |
-| macOS 13 及以上 · Apple Silicon 和 Intel | [DMG 安装包](https://github.com/webywz/Pickmo/releases/download/v2.2.1/ClipNest-2.2.1-macOS-universal.dmg) · [通用 ZIP](https://github.com/webywz/Pickmo/releases/download/v2.2.1/ClipNest-2.2.1-macOS-universal.zip) |
+| macOS 13 及以上 · Apple Silicon 和 Intel | [DMG 安装包](https://github.com/webywz/Pickmo/releases/download/v3.4.3/Pickmo-3.4.3-macOS-universal.dmg) · [通用 ZIP](https://github.com/webywz/Pickmo/releases/download/v3.4.3/Pickmo-3.4.3-macOS-universal.zip) |
 
 [查看全部版本和校验信息](https://github.com/webywz/Pickmo/releases) · [反馈问题](https://github.com/webywz/Pickmo/issues)
 
