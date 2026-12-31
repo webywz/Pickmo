@@ -9,14 +9,16 @@
 
 | 系统 | 下载 |
 | --- | --- |
-| Windows 10 / 11 x64 | [MSI 安装包](https://github.com/webywz/Pickmo/releases/download/windows-v3.4.3/Pickmo-3.4.3-Windows-x64.msi) · [便携 ZIP](https://github.com/webywz/Pickmo/releases/download/windows-v3.4.3/Pickmo-3.4.3-Windows-x64.zip) |
+| Windows 10 / 11 x64 | [MSI 安装包](https://github.com/webywz/Pickmo/releases/download/windows-v3.4.4/Pickmo-3.4.4-Windows-x64.msi) · [便携 ZIP](https://github.com/webywz/Pickmo/releases/download/windows-v3.4.4/Pickmo-3.4.4-Windows-x64.zip) |
 | macOS 13 及以上 · Apple Silicon 和 Intel | [DMG 安装包](https://github.com/webywz/Pickmo/releases/download/v3.4.3/Pickmo-3.4.3-macOS-universal.dmg) · [通用 ZIP](https://github.com/webywz/Pickmo/releases/download/v3.4.3/Pickmo-3.4.3-macOS-universal.zip) |
 
 [查看全部版本和校验信息](https://github.com/webywz/Pickmo/releases) · [反馈问题](https://github.com/webywz/Pickmo/issues)
 
 ## Windows
 
-运行 MSI 安装，或完整解压便携 ZIP 后启动程序。请保留与主程序同目录的 `Translation` 文件夹。Windows 3.4.3 未签名，请手动安装。下载后请按[该版本的发布说明](https://github.com/webywz/Pickmo/releases/tag/windows-v3.4.3)核对 SHA-256。
+运行 MSI 安装，或完整解压便携 ZIP 后启动程序。请保留与主程序同目录的 `Translation` 文件夹。Windows 3.4.4 未签名，请手动安装。下载后请按[该版本的发布说明](https://github.com/webywz/Pickmo/releases/tag/windows-v3.4.4)核对 SHA-256。
+
+在「偏好设置 → 常规 → 外观与材质」中可调节背景透明度。文字、图标和缩略图保持清晰。
 
 在目标输入框按 **Ctrl + Alt + V** 打开历史，输入关键词查找记录，选中后按回车粘贴。需要截图时，在「设置 → 截图」中开启，按 **Ctrl + 1** 框选区域。
 
