@@ -22,18 +22,21 @@
 
 ## macOS
 
-打开 DMG，把应用拖入「应用程序」，或解压 ZIP 后移入该目录。启动后在菜单栏找到应用图标。新版 Pickmo 使用彩色眠狐图标，旧版 ClipNest 仍使用折纸图标。macOS 2.2.1 使用本地签名，未经 Apple 公证，系统可能阻止首次打开。
+**拾刻 Pickmo 3.4.3** 同时支持 Apple Silicon 和 Intel。打开 DMG，把 Pickmo 拖入「应用程序」，或解压 ZIP 后移入该目录。启动后，在菜单栏点击彩色眠狐图标即可打开历史。
+
+本版使用本地签名，未经 Apple 公证，系统可能阻止首次打开。手动安装前请按[版本说明](https://github.com/webywz/Pickmo/releases/tag/v3.4.3)核对 SHA-256。应用内更新会自动验证 [ZIP 的 Ed25519 签名](https://github.com/webywz/Pickmo/releases/download/v3.4.3/Pickmo-3.4.3-macOS-universal.zip.sig)。
 
 在「系统设置 → 隐私与安全性 → 辅助功能」中允许该应用，即可在目标输入框按 **⌘⇧V** 打开历史，单击记录或按回车直接粘贴。也可以按 **⌘C** 复制选中项，再自行粘贴。
 
 <p align="center"><img src="assets/history.png" width="47%" alt="按类型筛选剪贴板历史">　<img src="assets/detail.png" width="47%" alt="空格查看完整文本和标签"></p>
 
+- **截图与录屏**　在「设置 → 截图与贴图」启用，按 **Control + 1** 框选，按提示允许屏幕录制。回车复制，⌘T 贴图，L 长截图，G 录屏。截图和长图成品默认保存在本机历史。
 - **找截图里的字**　开启图片文字识别后，可以用截图中的文字搜索，识别在 Mac 上完成。
 - **重复填写表单**　按住 ⌘ 依次选择多条记录，选择「连续粘贴」，在各个输入框按 ⌘⌥⇧V 逐条粘贴。
 - **翻译选中文字**　在 macOS 15 或更高版本按 ⌘T 进行中英翻译。首次使用可能需要下载系统语言包。
-- **管理历史**　默认保留最近 200 条记录。可调整保留数量、暂停记录，或在设置中排除指定应用。
+- **管理历史**　默认保留最近 2,000 条记录。可调整保留数量、暂停记录，或在设置中排除指定应用。
 
-**从旧版升级**　先退出旧版，备份整个 `~/Library/Application Support/ClipboardHistory` 目录。数据库升级到第 4 版后，旧客户端无法直接读取。回退时需要恢复升级前的备份。
+**从旧版升级**　先退出旧版，备份整个 `~/Library/Application Support/ClipboardHistory` 目录。从 ClipNest 或 Pickmo 3.4.0 升级请手动安装 Pickmo，避免同时运行两个版本。数据库升级到第 4 版后，旧客户端无法直接读取。回退时需要恢复升级前的备份。
 
 ## 反馈问题
 
